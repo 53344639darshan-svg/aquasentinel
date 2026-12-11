@@ -1,0 +1,58 @@
+{
+  "evaluated_at": "2026-12-10T00:18:35",
+  "checkpoint_path": "C:\\Users\\chand\\.gemini\\antigravity\\scratch\\AquaSentinel\\saved_models\\aquasentinel_unet.pth",
+  "checkpoint_size_bytes": 7822891,
+  "best_epoch": 14,
+  "split": "test",
+  "num_test_samples": 75,
+  "dataset_type": "Synthetic procedural pipeline images (AS_SYN_*)",
+  "real_world_validation": false,
+  "disclaimer": "Measured on 75 held-out synthetic procedural test pairs. These metrics verify segmentation capability on the synthetic dataset only and do NOT represent accuracy on real underwater photographs.",
+  "metrics": {
+    "accuracy": 0.9938812255859375,
+    "total_pixels": 4915200,
+    "Background": {
+      "precision": 0.9985680806065236,
+      "recall": 0.9952814553072441,
+      "f1": 0.9969220591502103,
+      "dice": 0.9969220591502103,
+      "iou": 0.9938630076000232,
+      "support_pixels": 4826912,
+      "predicted_pixels": 4811025
+    },
+    "Corrosion": {
+      "precision": 0.6901810104163539,
+      "recall": 0.8821362799263351,
+      "f1": 0.7744412819778702,
+      "dice": 0.7744412819778702,
+      "iou": 0.6319087536072557,
+      "support_pixels": 52128,
+      "predicted_pixels": 66626
+    },
+    "Crack": {
+      "precision": 0.6685236768802229,
+      "recall": 0.9612817089452603,
+      "f1": 0.7886089813800657,
+      "dice": 0.7886089813800657,
+      "iou": 0.650994575045208,
+      "support_pixels": 2247,
+      "predicted_pixels": 3231
+    },
+    "Coating Damage": {
+      "precision": 0.9570779182936069,
+      "recall": 0.9685076519328871,
+      "f1": 0.9627588632732922,
+      "dice": 0.9627588632732922,
+      "iou": 0.928191940315379,
+      "support_pixels": 33913,
+      "predicted_pixels": 34318
+    },
+    "macro_defect_avg": {
+      "precision": 0.771927535196728,
+      "recall": 0.9373085469348275,
+      "f1": 0.8419363755437427,
+      "dice": 0.8419363755437427,
+      "iou": 0.7370317563226142
+    }
+  }
+}

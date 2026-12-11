@@ -1,0 +1,154 @@
+{
+  "seed": 42,
+  "epochs": 14,
+  "batch_size": 8,
+  "learning_rate": 0.0012,
+  "base_channels": 16,
+  "image_size": 256,
+  "total_training_seconds": 1477.43,
+  "best_epoch": 14,
+  "best_validation_loss": 0.22046417891979217,
+  "best_validation_macro_dice": 0.8405421559552669,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.01655,
+      "val_loss": 0.94934,
+      "val_pixel_accuracy": 0.97416,
+      "val_macro_defect_dice": 0.07212,
+      "val_macro_defect_iou": 0.04041,
+      "learning_rate": 0.001185,
+      "duration_seconds": 88.23
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8075,
+      "val_loss": 0.73069,
+      "val_pixel_accuracy": 0.99101,
+      "val_macro_defect_dice": 0.55683,
+      "val_macro_defect_iou": 0.47716,
+      "learning_rate": 0.001142,
+      "duration_seconds": 101.73
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.66684,
+      "val_loss": 0.61312,
+      "val_pixel_accuracy": 0.98969,
+      "val_macro_defect_dice": 0.53426,
+      "val_macro_defect_iou": 0.44917,
+      "learning_rate": 0.001071,
+      "duration_seconds": 85.55
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5658,
+      "val_loss": 0.58772,
+      "val_pixel_accuracy": 0.96204,
+      "val_macro_defect_dice": 0.35349,
+      "val_macro_defect_iou": 0.24157,
+      "learning_rate": 0.000978,
+      "duration_seconds": 87.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.49718,
+      "val_loss": 0.45507,
+      "val_pixel_accuracy": 0.9897,
+      "val_macro_defect_dice": 0.62385,
+      "val_macro_defect_iou": 0.51376,
+      "learning_rate": 0.000866,
+      "duration_seconds": 86.81
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.43255,
+      "val_loss": 0.41119,
+      "val_pixel_accuracy": 0.98564,
+      "val_macro_defect_dice": 0.66558,
+      "val_macro_defect_iou": 0.50804,
+      "learning_rate": 0.000741,
+      "duration_seconds": 88.76
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.37935,
+      "val_loss": 0.35065,
+      "val_pixel_accuracy": 0.99176,
+      "val_macro_defect_dice": 0.76471,
+      "val_macro_defect_iou": 0.63259,
+      "learning_rate": 0.00061,
+      "duration_seconds": 121.77
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.33925,
+      "val_loss": 0.3171,
+      "val_pixel_accuracy": 0.99184,
+      "val_macro_defect_dice": 0.78148,
+      "val_macro_defect_iou": 0.6548,
+      "learning_rate": 0.000479,
+      "duration_seconds": 129.31
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.31326,
+      "val_loss": 0.28609,
+      "val_pixel_accuracy": 0.99086,
+      "val_macro_defect_dice": 0.76957,
+      "val_macro_defect_iou": 0.64331,
+      "learning_rate": 0.000354,
+      "duration_seconds": 100.63
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.28592,
+      "val_loss": 0.26447,
+      "val_pixel_accuracy": 0.99348,
+      "val_macro_defect_dice": 0.83129,
+      "val_macro_defect_iou": 0.72133,
+      "learning_rate": 0.000242,
+      "duration_seconds": 109.79
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.25569,
+      "val_loss": 0.24312,
+      "val_pixel_accuracy": 0.9919,
+      "val_macro_defect_dice": 0.82608,
+      "val_macro_defect_iou": 0.71386,
+      "learning_rate": 0.000149,
+      "duration_seconds": 132.56
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.23744,
+      "val_loss": 0.23344,
+      "val_pixel_accuracy": 0.99147,
+      "val_macro_defect_dice": 0.81976,
+      "val_macro_defect_iou": 0.70613,
+      "learning_rate": 7.8e-05,
+      "duration_seconds": 115.82
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.22659,
+      "val_loss": 0.22417,
+      "val_pixel_accuracy": 0.99282,
+      "val_macro_defect_dice": 0.83604,
+      "val_macro_defect_iou": 0.7279,
+      "learning_rate": 3.5e-05,
+      "duration_seconds": 117.4
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.22402,
+      "val_loss": 0.22046,
+      "val_pixel_accuracy": 0.99303,
+      "val_macro_defect_dice": 0.84054,
+      "val_macro_defect_iou": 0.73396,
+      "learning_rate": 2e-05,
+      "duration_seconds": 111.25
+    }
+  ]
+}

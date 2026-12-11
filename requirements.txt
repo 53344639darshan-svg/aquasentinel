@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pillow
+streamlit
+torch
+pandas
+reportlab
